@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Rosalind R. Gash — Software Projects</title>
-<meta name="description" content="A public record of nine products she conceived and built herself, from web SaaS, an email campaign engine, a financial decision system, and a bookkeeping course app to Windows desktop apps for recording and video podcast production." />
+<meta name="description" content="A public record of featured products she conceived and built herself, from web SaaS, an email campaign engine, a financial decision system, and a bookkeeping course app to Windows desktop apps for recording and video podcast production." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Rosalind R. Gash — Software Projects" />
 <meta property="og:description" content="A public record of the products Rosalind R. Gash conceives and builds herself, from the underlying problem through production." />
@@ -289,9 +289,9 @@
   /* ---------- Sections ---------- */
   section { scroll-margin-top: 96px; }
   .section { padding-top: clamp(72px, 9vw, 120px); }
-  .section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 32px; margin-bottom: 24px; }
+  .section-head { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 24px; }
   .section-head h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.05; font-weight: 800; letter-spacing: -0.035em; }
-  .section-head p { max-width: 52ch; color: var(--muted); }
+  .section-head p { max-width: 68ch; color: var(--muted); }
 
   /* ---------- Projects ---------- */
   .project + .project { margin-top: clamp(40px, 5vw, 64px); }
@@ -683,12 +683,12 @@
 
       <div class="tile t-stat a1">
         <p class="big" aria-hidden="true">~25</p>
-        <p class="what"><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Nearly 25 </span>years writing code<span>Long before my first full&#8209;stack product.</span></p>
+        <p class="what"><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Nearly 25 </span>years writing code<span>Across frontend and backend web development and object-oriented software development and programming.</span></p>
       </div>
 
       <div class="tile t-stat a2">
-        <p class="big" aria-hidden="true">7–8</p>
-        <p class="what"><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Seven or eight </span>full-stack apps since 2025<span>From personal productivity tools and Windows desktop apps to B2B and B2C SaaS.</span></p>
+        <p class="big" aria-hidden="true">10+</p>
+        <p class="what"><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ten or more </span>apps built since 2025<span>From personal productivity tools and Windows desktop apps to B2B and B2C SaaS.</span></p>
       </div>
 
       <div class="tile t-tools">
@@ -724,8 +724,8 @@
   <!-- ================= Projects ================= -->
   <section class="section wrap" id="projects" aria-labelledby="projects-title">
     <div class="section-head">
-      <h2 id="projects-title">Projects</h2>
-      <p>Nine products I conceived, designed, and built on my own: web SaaS, the outreach tool I built to market one of them, a financial decision system and the internal CRM behind it, two Windows desktop apps, and a bookkeeping course app for my own learning. Each one is labeled with its current status.</p>
+      <h2 id="projects-title">Featured projects</h2>
+      <p>A selection of the products I conceived, designed, and built on my own: web SaaS, the outreach tool I built to market one of them, a financial decision system and the internal CRM behind it, two Windows desktop apps, and a bookkeeping course app for my own learning. Each one is labeled with its current status.</p>
     </div>
 
     <!-- Scholium -->
@@ -741,7 +741,7 @@
             <p class="desc">A multi-tenant platform for homeschool co-ops, microschools, course providers, and learning centers. It connects enrollment, records, billing, and parent access in one place. It ran in production for about four months and is offline for now.</p>
           </div>
           <div class="video">
-            <video controls preload="metadata" playsinline aria-label="Scholium highlight reel">
+            <video controls preload="metadata" playsinline poster="assets/images/projects/card_intro.png" aria-label="Scholium highlight reel">
               <source src="assets/videos/scholium-highlight-reel.mp4" type="video/mp4" onerror="videoMissing(this)" />
             </video>
             <div class="video-fallback" role="note">
@@ -861,7 +861,7 @@
             <p class="desc">A workflow platform for solo and small import/export operators: plan landed costs, estimate duties, track shipments, and keep purchase orders, documents, and reconciliation in one system. It reached production and is offline for now.</p>
           </div>
           <div class="video">
-            <video controls preload="metadata" playsinline aria-label="Qorva Global Trade highlight reel">
+            <video controls preload="metadata" playsinline poster="assets/images/projects/title.png" aria-label="Qorva Global Trade highlight reel">
               <source src="assets/videos/qorva-highlight-web.mp4" type="video/mp4" onerror="videoMissing(this)" />
             </video>
             <div class="video-fallback" role="note">

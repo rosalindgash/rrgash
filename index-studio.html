@@ -337,8 +337,8 @@
 
   /* ---------- Sections ---------- */
   .section { padding: clamp(72px, 10vw, 128px) 0; border-top: 1px solid var(--line); position: relative; }
-  .section-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 64px; align-items: end; margin-bottom: clamp(48px, 6vw, 80px); }
-  .section-head h2 { font-size: clamp(32px, 4.4vw, 54px); line-height: 1.02; letter-spacing: -0.038em; margin-top: 16px; max-width: 16ch; }
+  .section-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-items: start; margin-bottom: clamp(48px, 6vw, 80px); }
+  .section-head h2 { font-size: clamp(32px, 4.4vw, 54px); line-height: 1.02; letter-spacing: -0.038em; margin-top: 16px; max-width: 22ch; }
   .edu-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-2); }
   .edu-item { display: grid; gap: 6px; padding: 26px 0; border-bottom: 1px solid var(--line); }
   .edu-when { font-family: var(--font-mono); font-size: 12.5px; color: var(--accent); letter-spacing: .02em; }
@@ -350,7 +350,7 @@
     .edu-when { grid-row: span 3; padding-top: 6px; }
     .edu-item > :not(.edu-when) { grid-column: 2; }
   }
-  .section-head p { color: var(--muted); font-size: 16.5px; max-width: 48ch; justify-self: end; }
+  .section-head p { color: var(--muted); font-size: 16.5px; max-width: 60ch; justify-self: start; }
 
   /* ---------- Case studies ---------- */
   .cases { --case-gap: clamp(72px, 9vw, 128px); display: grid; gap: var(--case-gap); }
@@ -533,10 +533,11 @@
 
   /* Project index */
   .case-index-list {
-    display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px;
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px;
     background: var(--line); border: 1px solid var(--line-2); border-radius: 12px; overflow: hidden;
     margin: calc(-1 * clamp(16px, 3vw, 40px)) 0 clamp(56px, 7vw, 96px);
   }
+  .case-index-list li:last-child { grid-column: span 2; }
   .case-index-list a {
     display: grid; gap: 4px; height: 100%; padding: 12px 14px; background: var(--surface);
     text-decoration: none; font-size: 13.5px; font-weight: 500; color: var(--text-2); line-height: 1.3;
@@ -645,8 +646,8 @@
     .hero-grid { grid-template-columns: minmax(0, 1fr); }
     .scope { max-width: 560px; }
     .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .case-index-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .case-index-list li:last-child { grid-column: span 2; }
+    .case-index-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .case-index-list li:last-child { grid-column: span 1; }
   }
   @media (max-width: 900px) {
     .case, .case.flip { grid-template-columns: minmax(0, 1fr); gap: 28px; }
@@ -761,9 +762,9 @@
           <a class="btn btn-ghost" href="mailto:rrgash@protonmail.com">Email me</a>
         </div>
         <dl class="facts reveal" style="--d:.25s">
-          <div class="fact"><dt>~25 yrs</dt><dd>writing code</dd></div>
-          <div class="fact"><dt>7–8</dt><dd>full-stack apps since 2025</dd></div>
-          <div class="fact"><dt>9</dt><dd>projects shown here</dd></div>
+          <div class="fact"><dt>~25 yrs</dt><dd>writing code across frontend, backend, and object-oriented development</dd></div>
+          <div class="fact"><dt>10+</dt><dd>apps built since 2025</dd></div>
+          <div class="fact"><dt>9</dt><dd>featured projects</dd></div>
           <div class="fact"><dt>Brookings</dt><dd>South Dakota</dd></div>
         </dl>
       </div>
@@ -798,7 +799,7 @@
       <div class="section-head">
         <div class="reveal">
           <span class="eyebrow">Selected work</span>
-          <h2 id="work-title">Nine projects, conceived and built by me.</h2>
+          <h2 id="work-title">Featured projects, conceived and built by me.</h2>
         </div>
         <p class="reveal" style="--d:.08s">Web SaaS, the outreach tool I built to market one of them, the systems behind a planned consulting practice, Windows desktop apps I built for my own use, and a bookkeeping course app for my own learning. Each write-up covers what it is, what I built, and the decisions that shaped it.</p>
       </div>
@@ -827,7 +828,7 @@
                 <div class="spacer"></div>
               </div>
               <div class="ratio">
-                <video controls preload="metadata" playsinline aria-label="Scholium highlight reel" onerror="videoFallback(this)">
+                <video controls preload="metadata" playsinline poster="assets/images/projects/card_intro.png" aria-label="Scholium highlight reel" onerror="videoFallback(this)">
                   <source src="assets/videos/scholium-highlight-reel.mp4" type="video/mp4" onerror="videoFallback(this)" />
                 </video>
                 <div class="vfallback" hidden>
@@ -966,7 +967,7 @@
                 <div class="spacer"></div>
               </div>
               <div class="ratio">
-                <video controls preload="metadata" playsinline aria-label="Qorva Global Trade highlight reel" onerror="videoFallback(this)">
+                <video controls preload="metadata" playsinline poster="assets/images/projects/title.png" aria-label="Qorva Global Trade highlight reel" onerror="videoFallback(this)">
                   <source src="assets/videos/qorva-highlight-web.mp4" type="video/mp4" onerror="videoFallback(this)" />
                 </video>
                 <div class="vfallback" hidden>
