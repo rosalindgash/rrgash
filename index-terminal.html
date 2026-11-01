@@ -674,17 +674,19 @@
       <div class="sec-head">
         <p class="sec-label"><span class="n">01</span><span>build records</span></p>
         <h2 id="projects-h">Projects</h2>
-        <p>Seven products, each built end to end: web SaaS, a financial decision system, and Windows desktop apps. Each record lists what it does, the calls I made along the way, and the stack it runs on.</p>
+        <p>Nine products, each built end to end: web SaaS, an email campaign engine, a financial decision system, Windows desktop apps, and a bookkeeping course app. Each record lists what it does, the calls I made along the way, and the stack it runs on.</p>
       </div>
 
       <ol class="index" aria-label="Record index">
         <li><a href="#scholium"><span class="id">REC-01</span><span class="name">Scholium</span><span class="cat">Education SaaS</span><span class="chip offline">Offline</span><span class="go" aria-hidden="true">&darr;</span></a></li>
-        <li><a href="#qorva"><span class="id">REC-02</span><span class="name">Qorva Global Trade</span><span class="cat">Trade &amp; finance SaaS</span><span class="chip offline">Offline</span><span class="go" aria-hidden="true">&darr;</span></a></li>
-        <li><a href="#decision-suite"><span class="id">REC-03</span><span class="name">SaaS Financial Decision Suite</span><span class="cat">Financial decision system</span><span class="chip offline">Offline</span><span class="go" aria-hidden="true">&darr;</span></a></li>
-        <li><a href="#ops"><span class="id">REC-04</span><span class="name">Ops</span><span class="cat">CRM &amp; client portal</span><span class="chip internal">Internal</span><span class="go" aria-hidden="true">&darr;</span></a></li>
-        <li><a href="#rosalindcam-studio"><span class="id">REC-05</span><span class="name">RosalindCam Studio</span><span class="cat">Video podcast production</span><span class="chip personal">Personal build · v0.12</span><span class="go" aria-hidden="true">&darr;</span></a></li>
-        <li><a href="#rosalindcam"><span class="id">REC-06</span><span class="name">RosalindCam</span><span class="cat">Screen &amp; webcam recorder</span><span class="chip personal">Personal build</span><span class="go" aria-hidden="true">&darr;</span></a></li>
-        <li><a href="#pingbuoy"><span class="id">REC-07</span><span class="name">PingBuoy</span><span class="cat">Website monitoring SaaS</span><span class="chip live">Archived · live demo</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#livesheet"><span class="id">REC-02</span><span class="name">LiveSheet Campaigns</span><span class="cat">Email campaign engine</span><span class="chip offline">Offline</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#qorva"><span class="id">REC-03</span><span class="name">Qorva Global Trade</span><span class="cat">Trade &amp; finance SaaS</span><span class="chip offline">Offline</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#decision-suite"><span class="id">REC-04</span><span class="name">SaaS Financial Decision Suite</span><span class="cat">Financial decision system</span><span class="chip offline">Offline</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#ops"><span class="id">REC-05</span><span class="name">Ops</span><span class="cat">CRM &amp; client portal</span><span class="chip internal">Internal</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#rosalindcam-studio"><span class="id">REC-06</span><span class="name">RosalindCam Studio</span><span class="cat">Video podcast production</span><span class="chip personal">Personal build · v0.12</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#rosalindcam"><span class="id">REC-07</span><span class="name">RosalindCam</span><span class="cat">Screen &amp; webcam recorder</span><span class="chip personal">Personal build</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#applied-bookkeeping"><span class="id">REC-08</span><span class="name">Applied Full-Charge Bookkeeping</span><span class="cat">EdTech · personal learning app</span><span class="chip personal">Personal build · v1.0</span><span class="go" aria-hidden="true">&darr;</span></a></li>
+        <li><a href="#pingbuoy"><span class="id">REC-09</span><span class="name">PingBuoy</span><span class="cat">Website monitoring SaaS</span><span class="chip live">Archived · live demo</span><span class="go" aria-hidden="true">&darr;</span></a></li>
       </ol>
 
       <div class="records">
@@ -766,10 +768,76 @@
           <p class="status-line"><span class="k">status:</span><span>Ran in production for about four months. Offline for now; the highlight reel shows it working.</span></p>
         </article>
 
-        <!-- REC-02 Qorva -->
+        <!-- REC-02 LiveSheet Campaigns -->
+        <article class="record" id="livesheet" aria-labelledby="livesheet-h">
+          <div class="rec-bar">
+            <span class="id">REC-02</span><span class="sep" aria-hidden="true">/</span><span class="slug">livesheet-campaigns</span><span class="sep" aria-hidden="true">/</span><span class="cat">Email campaign engine · web</span>
+            <span class="chip offline">Offline</span>
+          </div>
+          <div class="rec-body">
+            <div class="rec-main">
+              <div class="rec-title">
+                <p class="eyebrow">Email campaign engine · web</p>
+                <h3 id="livesheet-h">LiveSheet Campaigns</h3>
+                <p class="kicker">Spreadsheet-driven email outreach through Google Sheets and Gmail. I built it in about a week to run Scholium's outreach, and used it successfully in production.</p>
+              </div>
+              <div class="panel">
+                <dl class="kv">
+                  <div><dt>contacts</dt><dd>A Google Sheet per campaign <span class="muted">· read fresh on every run</span></dd></div>
+                  <div><dt>sending</dt><dd>Gmail API, from my own account</dd></div>
+                  <div><dt>sequences</dt><dd>Up to three touches, with a delay between each</dd></div>
+                  <div><dt>schedule</dt><dd>Days, time, and time zone per campaign</dd></div>
+                  <div><dt>writeback</dt><dd>Every outcome recorded on the contact's row</dd></div>
+                  <div><dt>compliance</dt><dd>Built to meet CAN-SPAM</dd></div>
+                </dl>
+              </div>
+            </div>
+            <div class="rec-side">
+              <div>
+                <p class="label">safeguards</p>
+                <ul class="features">
+                  <li><strong>A unique unsubscribe link</strong> in every email</li>
+                  <li><strong>Opt-outs honored</strong> across all campaigns</li>
+                  <li><strong>Follow-ups stop</strong> when someone replies</li>
+                  <li><strong>Bounced addresses</strong> suppressed automatically</li>
+                  <li><strong>Daily caps</strong> per campaign and overall</li>
+                  <li><strong>Test sends and dry runs</strong> before real ones</li>
+                </ul>
+              </div>
+              <div>
+                <p class="label">stack</p>
+                <ul class="tags"><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>PostgreSQL</li><li>Google OAuth</li><li>Gmail API</li><li>Google Sheets API</li><li>Hetzner VPS</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="rec-log">
+            <p class="label">decisions</p>
+            <ol class="log">
+              <li>
+                <span class="tag">product</span>
+                <h4>Live rows, not snapshots</h4>
+                <p>Mail-merge tools freeze the list when a campaign starts. LiveSheet rereads the Sheet on every run, so contacts added mid-campaign are picked up at the next send.</p>
+              </li>
+              <li>
+                <span class="tag">legal</span>
+                <h4>Built to meet CAN-SPAM</h4>
+                <p>Every email carries a unique unsubscribe link, and opt-outs go on a global suppression list that every campaign checks before sending. Replies and permanent bounces stop follow-ups automatically.</p>
+              </li>
+              <li>
+                <span class="tag">infra</span>
+                <h4>Moved off Supabase</h4>
+                <p>It launched on Vercel with Supabase. When it outgrew Supabase's free plan, I moved it to a Hetzner VPS with plain PostgreSQL.</p>
+                <p class="diff"><span class="rm">&minus;Supabase</span><span class="rm">&minus;Vercel</span><span class="add">+PostgreSQL</span><span class="add">+Hetzner VPS</span></p>
+              </li>
+            </ol>
+          </div>
+          <p class="status-line"><span class="k">status:</span><span>Used in production for Scholium's outreach. Offline for now.</span></p>
+        </article>
+
+        <!-- REC-03 Qorva -->
         <article class="record" id="qorva" aria-labelledby="qorva-h">
           <div class="rec-bar">
-            <span class="id">REC-02</span><span class="sep" aria-hidden="true">/</span><span class="slug">qorva</span><span class="sep" aria-hidden="true">/</span><span class="cat">Trade &amp; finance SaaS · web</span>
+            <span class="id">REC-03</span><span class="sep" aria-hidden="true">/</span><span class="slug">qorva</span><span class="sep" aria-hidden="true">/</span><span class="cat">Trade &amp; finance SaaS · web</span>
             <span class="chip offline">Offline</span>
           </div>
           <div class="rec-body">
@@ -844,10 +912,10 @@
           <p class="status-line"><span class="k">status:</span><span>Reached production. Offline for now; the highlight reel shows it in use.</span></p>
         </article>
 
-        <!-- REC-03 Decision Suite -->
+        <!-- REC-04 Decision Suite -->
         <article class="record" id="decision-suite" aria-labelledby="suite-h">
           <div class="rec-bar">
-            <span class="id">REC-03</span><span class="sep" aria-hidden="true">/</span><span class="slug">decision-suite</span><span class="sep" aria-hidden="true">/</span><span class="cat">Financial decision system · web</span>
+            <span class="id">REC-04</span><span class="sep" aria-hidden="true">/</span><span class="slug">decision-suite</span><span class="sep" aria-hidden="true">/</span><span class="cat">Financial decision system · web</span>
             <span class="chip offline">Offline</span>
           </div>
           <div class="rec-body">
@@ -909,13 +977,13 @@
               </li>
             </ol>
           </div>
-          <p class="status-line"><span class="k">status:</span><span>Offline for now, along with rosalindgash.com. Paired with REC-04.</span></p>
+          <p class="status-line"><span class="k">status:</span><span>Offline for now, along with rosalindgash.com. Paired with REC-05.</span></p>
         </article>
 
-        <!-- REC-04 Ops -->
+        <!-- REC-05 Ops -->
         <article class="record" id="ops" aria-labelledby="ops-h">
           <div class="rec-bar">
-            <span class="id">REC-04</span><span class="sep" aria-hidden="true">/</span><span class="slug">ops</span><span class="sep" aria-hidden="true">/</span><span class="cat">CRM &amp; client portal · web</span>
+            <span class="id">REC-05</span><span class="sep" aria-hidden="true">/</span><span class="slug">ops</span><span class="sep" aria-hidden="true">/</span><span class="cat">CRM &amp; client portal · web</span>
             <span class="chip internal">Internal</span>
           </div>
           <div class="rec-body">
@@ -928,7 +996,7 @@
               <div class="panel">
                 <dl class="kv">
                   <div><dt>type</dt><dd>Internal tool <span class="muted">· no public link</span></dd></div>
-                  <div><dt>venture</dt><dd>rosalindgash.com consulting practice <span class="muted">· with <a href="#decision-suite">REC-03</a></span></dd></div>
+                  <div><dt>venture</dt><dd>rosalindgash.com consulting practice <span class="muted">· with <a href="#decision-suite">REC-04</a></span></dd></div>
                   <div><dt>client portal</dt><dd>Token-scoped and read-only, for document exchange</dd></div>
                   <div><dt>backend</dt><dd>FastAPI with MongoDB (Motor)</dd></div>
                   <div><dt>frontend</dt><dd>React</dd></div>
@@ -970,10 +1038,10 @@
           <p class="status-line"><span class="k">status:</span><span>Internal. Described here; not publicly accessible.</span></p>
         </article>
 
-        <!-- REC-05 RosalindCam Studio -->
+        <!-- REC-06 RosalindCam Studio -->
         <article class="record" id="rosalindcam-studio" aria-labelledby="studio-h">
           <div class="rec-bar">
-            <span class="id">REC-05</span><span class="sep" aria-hidden="true">/</span><span class="slug">rosalindcam-studio</span><span class="sep" aria-hidden="true">/</span><span class="cat">Video podcast production · Windows</span>
+            <span class="id">REC-06</span><span class="sep" aria-hidden="true">/</span><span class="slug">rosalindcam-studio</span><span class="sep" aria-hidden="true">/</span><span class="cat">Video podcast production · Windows</span>
             <span class="chip personal">Personal build · v0.12</span>
           </div>
           <div class="rec-body wide">
@@ -1055,10 +1123,10 @@
           <p class="status-line"><span class="k">status:</span><span>Personal build, v0.12. Real-device acceptance of the guest features is still in progress.</span></p>
         </article>
 
-        <!-- REC-06 RosalindCam -->
+        <!-- REC-07 RosalindCam -->
         <article class="record" id="rosalindcam" aria-labelledby="cam-h">
           <div class="rec-bar">
-            <span class="id">REC-06</span><span class="sep" aria-hidden="true">/</span><span class="slug">rosalindcam</span><span class="sep" aria-hidden="true">/</span><span class="cat">Screen &amp; webcam recorder · Windows</span>
+            <span class="id">REC-07</span><span class="sep" aria-hidden="true">/</span><span class="slug">rosalindcam</span><span class="sep" aria-hidden="true">/</span><span class="cat">Screen &amp; webcam recorder · Windows</span>
             <span class="chip personal">Personal build</span>
           </div>
           <div class="rec-body">
@@ -1123,10 +1191,68 @@
           <p class="status-line"><span class="k">status:</span><span>Personal build. Shares its Core library with RosalindCam Studio.</span></p>
         </article>
 
-        <!-- REC-07 PingBuoy -->
+        <!-- REC-08 Applied Full-Charge Bookkeeping -->
+        <article class="record" id="applied-bookkeeping" aria-labelledby="afcb-h">
+          <div class="rec-bar">
+            <span class="id">REC-08</span><span class="sep" aria-hidden="true">/</span><span class="slug">bookkeeping</span><span class="sep" aria-hidden="true">/</span><span class="cat">EdTech · personal learning app</span>
+            <span class="chip personal">Personal build · v1.0</span>
+          </div>
+          <div class="rec-body">
+            <div class="rec-main">
+              <div class="rec-title">
+                <p class="eyebrow">EdTech · personal learning app</p>
+                <h3 id="afcb-h">Applied Full-Charge Bookkeeping</h3>
+                <p class="kicker">A self-paced bookkeeping curriculum I built for myself, in a single self-contained web page. Another foray into EdTech, alongside Scholium.</p>
+              </div>
+              <figure class="media shot-fig">
+                <div class="media-bar"><span class="file">dashboard</span><span class="len">screenshot</span></div>
+                <div class="shot r16x10">
+                  <img src="assets/images/projects/applied-bookkeeping.jpg" width="1440" height="900" alt="Applied Full-Charge Bookkeeping dashboard: a sidebar listing the ten phases with an overall progress bar at 6 of 25 lessons, and a main area with summary cards for 24% course complete, 6 lessons done, 10 phases and 57 study hours, above cards for each phase with completed lessons checked off." />
+                </div>
+              </figure>
+              <p class="fineprint"><span class="k">note:</span> Dashboard partway through the course. Progress is saved in the browser.</p>
+            </div>
+            <div class="rec-side">
+              <div>
+                <p class="label">curriculum</p>
+                <ul class="features">
+                  <li><strong>25 lessons</strong> across ten phases, about 57 hours</li>
+                  <li><strong>Quizzes</strong> on each lesson</li>
+                  <li><strong>Homework with grading rubrics</strong> and practical exercises</li>
+                  <li><strong>A capstone practicum</strong></li>
+                  <li><strong>AIPB Certified Bookkeeper</strong> exam prep material</li>
+                  <li><strong>Dashboard</strong> with progress tracking</li>
+                </ul>
+              </div>
+              <div>
+                <p class="label">stack</p>
+                <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Alpine.js 3.14.0</li><li>Browser localStorage</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="rec-log">
+            <p class="label">decisions</p>
+            <ol class="log">
+              <li>
+                <span class="tag">ai</span>
+                <h4>Copy-the-prompt AI grading</h4>
+                <p>Each homework assignment has a Copy Prompt + Rubric button that builds a grading prompt from the assignment and its rubric. I paste it into ChatGPT or Claude myself.</p>
+              </li>
+              <li>
+                <span class="tag">architecture</span>
+                <h4>One file, no backend</h4>
+                <p>The whole app is a single HTML file with no server and no database. Progress lives in the browser's local storage.</p>
+                <p class="diff"><span class="add">1 HTML file</span><span class="rm">0 servers</span><span class="rm">0 databases</span></p>
+              </li>
+            </ol>
+          </div>
+          <p class="status-line"><span class="k">status:</span><span>Complete at v1.0. A personal learning project I use for my own study.</span></p>
+        </article>
+
+        <!-- REC-09 PingBuoy -->
         <article class="record" id="pingbuoy" aria-labelledby="pingbuoy-h">
           <div class="rec-bar">
-            <span class="id">REC-07</span><span class="sep" aria-hidden="true">/</span><span class="slug">pingbuoy</span><span class="sep" aria-hidden="true">/</span><span class="cat">Website monitoring SaaS · web</span>
+            <span class="id">REC-09</span><span class="sep" aria-hidden="true">/</span><span class="slug">pingbuoy</span><span class="sep" aria-hidden="true">/</span><span class="cat">Website monitoring SaaS · web</span>
             <span class="chip live">Archived · live demo</span>
           </div>
           <div class="rec-body">

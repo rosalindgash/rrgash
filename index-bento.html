@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Rosalind R. Gash — Software Projects</title>
-<meta name="description" content="A public record of seven products she conceived and built herself, from web SaaS and a financial decision system to Windows desktop apps for recording and video podcast production." />
+<meta name="description" content="A public record of nine products she conceived and built herself, from web SaaS, an email campaign engine, a financial decision system, and a bookkeeping course app to Windows desktop apps for recording and video podcast production." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Rosalind R. Gash — Software Projects" />
 <meta property="og:description" content="A public record of the products Rosalind R. Gash conceives and builds herself, from the underlying problem through production." />
@@ -47,6 +47,8 @@
     --qor-bg: #e5ebfb; --qor-ink: #1b3a8f; --qor-solid: #1f46b5; --qor-on: #ffffff;
     --png-bg: #fde8df; --png-ink: #9e3412; --png-solid: #b93d0c; --png-on: #ffffff;
     --ops-bg: #e0f1f6; --ops-ink: #0b5568; --ops-solid: #0e6e86; --ops-on: #ffffff;
+    --ls-bg: #ebf4d9; --ls-ink: #3b5609; --ls-solid: #4c720b; --ls-on: #ffffff;
+    --afc-bg: #faefd6; --afc-ink: #774a00; --afc-solid: #9a5c00; --afc-on: #ffffff;
     --dss-bg: #e9ecf1; --dss-ink: #262f3d; --dss-solid: #2b3445; --dss-on: #ffffff;
     --rcs-bg: #f6efd6; --rcs-ink: #0f5c43; --rcs-solid: #0f6b4e; --rcs-on: #ffffff;
     --rc-bg: #f6e8f4; --rc-ink: #7b2569; --rc-solid: #8e2c8a; --rc-on: #ffffff;
@@ -85,6 +87,8 @@
       --qor-bg: #111a33; --qor-ink: #9db7ff; --qor-solid: #7d9cf5; --qor-on: #050b1f;
       --png-bg: #2b1610; --png-ink: #ffa27f; --png-solid: #ff8a5c; --png-on: #2a0e04;
       --ops-bg: #0d2229; --ops-ink: #74d3ea; --ops-solid: #3fb8d6; --ops-on: #04151b;
+      --ls-bg: #1a230b; --ls-ink: #b6dd6a; --ls-solid: #9bcb3f; --ls-on: #111904;
+      --afc-bg: #2a1f09; --afc-ink: #f1c46a; --afc-solid: #e3a83c; --afc-on: #1c1303;
       --dss-bg: #1a1f29; --dss-ink: #c3cee0; --dss-solid: #c3cee0; --dss-on: #10141b;
       --rcs-bg: #102a20; --rcs-ink: #e9c46a; --rcs-solid: #e9c46a; --rcs-on: #1a1405;
       --rc-bg: #26132a; --rc-ink: #f2a6dd; --rc-solid: #e48ad0; --rc-on: #2a0a24;
@@ -294,6 +298,8 @@
   .p-sch { --a-bg: var(--sch-bg); --a-ink: var(--sch-ink); --a-solid: var(--sch-solid); --a-on: var(--sch-on); }
   .p-qor { --a-bg: var(--qor-bg); --a-ink: var(--qor-ink); --a-solid: var(--qor-solid); --a-on: var(--qor-on); }
   .p-png { --a-bg: var(--png-bg); --a-ink: var(--png-ink); --a-solid: var(--png-solid); --a-on: var(--png-on); }
+  .p-afc { --a-bg: var(--afc-bg); --a-ink: var(--afc-ink); --a-solid: var(--afc-solid); --a-on: var(--afc-on); }
+  .p-ls { --a-bg: var(--ls-bg); --a-ink: var(--ls-ink); --a-solid: var(--ls-solid); --a-on: var(--ls-on); }
   .p-ops { --a-bg: var(--ops-bg); --a-ink: var(--ops-ink); --a-solid: var(--ops-solid); --a-on: var(--ops-on); }
   .p-dss { --a-bg: var(--dss-bg); --a-ink: var(--dss-ink); --a-solid: var(--dss-solid); --a-on: var(--dss-on); }
   .p-rcs { --a-bg: var(--rcs-bg); --a-ink: var(--rcs-ink); --a-solid: var(--rcs-solid); --a-on: var(--rcs-on); }
@@ -504,6 +510,12 @@
 
   /* Ops */
   .p-ops .feature { --c: 7; --r: 2; }
+  .p-ls .feature { --c: 7; --r: 2; }
+  .p-afc .feature { --c: 8; --r: 2; }
+  .p-afc .t-grade, .p-afc .t-curr { --c: 4; }
+  .p-afc .t-file { --c: 12; }
+  .p-ls .t-live, .p-ls .t-move { --c: 5; }
+  .p-ls .feature .stack-row { margin-top: 18px; }
   .p-ops .t-portal, .p-ops .t-why { --c: 5; }
   .p-ops .t-why .stack-row { margin-top: auto; padding-top: 16px; }
   .featlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: auto; }
@@ -568,6 +580,9 @@
     .p-sch .t-ai, .p-sch .t-plans, .p-qor .t-fx, .p-qor .t-plans { --t: 3; }
     .p-png .t-cta { --t: 6; min-height: 240px; }
     .p-ops .t-portal, .p-ops .t-why { --t: 3; }
+    .p-ls .t-live, .p-ls .t-move { --t: 3; }
+    .p-afc .t-grade, .p-afc .t-curr { --t: 3; }
+    .p-afc .t-file { --t: 6; }
     .p-dss .t-checks, .p-dss .t-scen, .p-dss .t-calc, .p-dss .t-a11y { --t: 3; }
     .p-dss .t-mods { --t: 6; }
     .p-rcs .t-why, .p-rcs .t-eng { --t: 3; }
@@ -710,7 +725,7 @@
   <section class="section wrap" id="projects" aria-labelledby="projects-title">
     <div class="section-head">
       <h2 id="projects-title">Projects</h2>
-      <p>Seven products I conceived, designed, and built on my own: web SaaS, a financial decision system and the internal CRM behind it, and two Windows desktop apps. Each one is labeled with its current status.</p>
+      <p>Nine products I conceived, designed, and built on my own: web SaaS, the outreach tool I built to market one of them, a financial decision system and the internal CRM behind it, two Windows desktop apps, and a bookkeeping course app for my own learning. Each one is labeled with its current status.</p>
     </div>
 
     <!-- Scholium -->
@@ -790,13 +805,56 @@
       </div>
     </article>
 
+    <p class="pairing"><span>Built for Scholium’s outreach</span></p>
+
+    <!-- LiveSheet Campaigns -->
+    <article class="project p-ls" aria-labelledby="ls-title">
+      <div class="bento">
+        <div class="tile feature">
+          <div>
+            <div class="top">
+              <p class="kicker">02 · Email campaign engine</p>
+              <span class="badge offline">Offline</span>
+            </div>
+            <h3 id="ls-title">LiveSheet Campaigns</h3>
+            <p class="desc">Spreadsheet-driven email outreach through Google Sheets and Gmail. I built it in about a week to run Scholium’s outreach, used it successfully in production, and built it to meet the legal requirements for commercial email under CAN-SPAM. It’s offline for now.</p>
+          </div>
+          <p class="label" style="margin-top:22px;margin-bottom:12px">Safeguards on every send</p>
+          <ul class="featlist" style="margin-top:0">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Unsubscribe link in every email</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg>Opt-outs honored across all campaigns</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14l-5-5 5-5"/><path d="M4 9h10a6 6 0 0 1 6 6v4"/></svg>Follow-ups stop on reply</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6M15 15l4 4M19 15l-4 4"/></svg>Bounces suppressed automatically</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/></svg>Daily caps, per campaign and overall</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg>Test sends and dry runs first</li>
+          </ul>
+          <div class="stack-row">
+            <span class="label">Stack</span>
+            <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">PostgreSQL</span><span class="chip">Google OAuth</span><span class="chip">Gmail API</span><span class="chip">Google Sheets API</span><span class="chip">Hetzner VPS</span>
+          </div>
+        </div>
+
+        <div class="tile tint mini t-live">
+          <p class="label">Product principle</p>
+          <h4>Live rows, not snapshots</h4>
+          <p>Mail-merge tools freeze the list when a campaign starts. LiveSheet rereads each campaign’s Sheet on every run, so contacts added mid-campaign are picked up at the next send. Every outcome is written back to the contact’s row.</p>
+        </div>
+
+        <div class="tile mini t-move">
+          <p class="label">Infrastructure</p>
+          <h4>Moved off Supabase</h4>
+          <p>It launched on Vercel with Supabase. When it outgrew Supabase’s free plan, I moved it to a Hetzner VPS and swapped Supabase for plain PostgreSQL.</p>
+        </div>
+      </div>
+    </article>
+
     <!-- Qorva -->
     <article class="project p-qor" aria-labelledby="qor-title">
       <div class="bento">
         <div class="tile feature">
           <div>
             <div class="top">
-              <p class="kicker">02 · Trade &amp; finance SaaS</p>
+              <p class="kicker">03 · Trade &amp; finance SaaS</p>
               <span class="badge offline">Offline</span>
             </div>
             <h3 id="qor-title">Qorva Global Trade</h3>
@@ -870,7 +928,7 @@
         <div class="tile feature">
           <div>
             <div class="top">
-              <p class="kicker">03 · Financial decision system</p>
+              <p class="kicker">04 · Financial decision system</p>
               <span class="badge offline">Offline</span>
             </div>
             <h3 id="dss-title">SaaS Financial Decision Suite</h3>
@@ -940,7 +998,7 @@
         <div class="tile feature">
           <div>
             <div class="top">
-              <p class="kicker">04 · CRM &amp; client portal</p>
+              <p class="kicker">05 · CRM &amp; client portal</p>
               <span class="badge internal">Internal</span>
             </div>
             <h3 id="ops-title">Ops</h3>
@@ -979,7 +1037,7 @@
         <div class="tile feature">
           <div>
             <div class="top">
-              <p class="kicker">05 · Video podcast production · Windows desktop</p>
+              <p class="kicker">06 · Video podcast production · Windows desktop</p>
               <span class="badge personal">Personal build · v0.12</span>
             </div>
             <div class="app-head">
@@ -1051,7 +1109,7 @@
         <div class="tile feature">
           <div>
             <div class="top">
-              <p class="kicker">06 · Screen &amp; webcam recorder · Windows desktop</p>
+              <p class="kicker">07 · Screen &amp; webcam recorder · Windows desktop</p>
               <span class="badge personal">Personal build</span>
             </div>
             <div class="app-head">
@@ -1108,13 +1166,55 @@
       </div>
     </article>
 
+    <!-- Applied Full-Charge Bookkeeping -->
+    <article class="project p-afc" aria-labelledby="afc-title">
+      <div class="bento">
+        <div class="tile feature">
+          <div>
+            <div class="top">
+              <p class="kicker">08 · EdTech · Personal learning app</p>
+              <span class="badge personal">Personal build · v1.0</span>
+            </div>
+            <h3 id="afc-title">Applied Full-Charge Bookkeeping</h3>
+            <p class="desc">A self-paced curriculum I built for myself to develop practical full-charge bookkeeping skills, and another foray into EdTech alongside Scholium. Lessons, quizzes, homework assignments with grading rubrics, practical exercises, a capstone practicum, and AIPB Certified Bookkeeper exam prep, with progress tracked on a dashboard.</p>
+          </div>
+          <figure class="shot crop">
+            <div class="frame"><img src="assets/images/projects/applied-bookkeeping.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Applied Full-Charge Bookkeeping dashboard: a sidebar listing the ten phases with an overall progress bar at 6 of 25 lessons, and a main area with summary cards for 24% course complete, 6 lessons done, 10 phases and 57 study hours, above cards for each phase with completed lessons checked off." /></div>
+            <figcaption>Dashboard partway through the course, with progress saved in the browser.</figcaption>
+          </figure>
+          <div class="stack-row">
+            <span class="label">Stack</span>
+            <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Alpine.js 3.14.0</span><span class="chip">Browser localStorage</span>
+          </div>
+        </div>
+
+        <div class="tile tint mini t-curr">
+          <p class="label">Curriculum</p>
+          <p class="figure" style="font-size:clamp(2rem,3vw,2.6rem);font-weight:800;letter-spacing:-0.04em;line-height:1;margin-top:14px;color:var(--a-ink)">25 lessons</p>
+          <p style="margin-top:8px">Across ten phases and about 57 hours of study, from the accounting equation to a capstone practicum.</p>
+        </div>
+
+        <div class="tile mini t-grade">
+          <p class="label">AI-assisted grading</p>
+          <h4>Copy the prompt, then paste it</h4>
+          <p>Each homework assignment has a Copy Prompt + Rubric button that builds a grading prompt from the assignment and its rubric. I paste it into ChatGPT or Claude myself.</p>
+        </div>
+
+        <div class="tile mini t-file">
+          <p class="label">Architecture</p>
+          <h4>One file, no backend</h4>
+          <p>The whole app is a single HTML file with no server and no database. Progress lives in the browser’s local storage.</p>
+        </div>
+      </div>
+    </article>
+
     <!-- PingBuoy -->
     <article class="project p-png" aria-labelledby="png-title">
       <div class="bento">
         <div class="tile feature">
           <div>
             <div class="top">
-              <p class="kicker">07 · Website monitoring SaaS</p>
+              <p class="kicker">09 · Website monitoring SaaS</p>
               <span class="badge archived">Archived · live demo</span>
             </div>
             <h3 id="png-title">PingBuoy</h3>

@@ -408,6 +408,19 @@
   .preview-link:hover .frame { transform: translateY(-3px); border-color: var(--accent-line); }
   @media (prefers-reduced-motion: reduce) { .preview-link:hover .frame { transform: none; } }
 
+  .lsx { height: 100%; display: grid; grid-template-rows: auto 1fr; gap: 4%; padding: 5% 6%; }
+  .lsx-head { display: flex; justify-content: space-between; gap: 10px; font-family: var(--font-mono); font-size: clamp(7.5px, .85vw, 12px); color: var(--muted); white-space: nowrap; }
+  .lsx-head b { color: var(--text); font-weight: 500; }
+  .lsx-grid { border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden; background: var(--surface); display: grid; grid-auto-rows: 1fr; }
+  .lsx-row { display: grid; grid-template-columns: 9% 1fr 34%; align-items: center; border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: clamp(7px, .8vw, 11.5px); color: var(--text-2); min-height: 0; }
+  .lsx-row:first-child { border-top: 0; background: var(--surface-2); color: var(--muted); }
+  .lsx-row > * { padding: 0 8%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lsx-row > :not(:first-child) { border-left: 1px solid var(--line); height: 100%; display: flex; align-items: center; }
+  .lsx-row i { display: block; height: 7px; border-radius: 4px; background: var(--line-2); }
+  .lsx-tag { padding: 2px 7px; border-radius: 999px; background: var(--neutral-soft); color: var(--text-2); }
+  .lsx-tag.ok { background: var(--ok-soft); color: var(--ok); }
+  .lsx-tag.warn { background: var(--warn-soft); color: var(--warn); }
+  .lsx-tag.acc { background: var(--accent-soft); color: var(--accent-ink); }
   .pb { display: grid; grid-template-columns: 26% 1fr; height: 100%; }
   .pb-side { border-right: 1px solid var(--line); padding: 7% 10%; display: grid; align-content: start; gap: 9%; background: var(--surface); }
   .pb-logo { display: flex; align-items: center; gap: 6px; font-family: var(--font-display); font-weight: 600; font-size: clamp(9px, 1vw, 13px); color: var(--text); letter-spacing: -0.02em; }
@@ -699,6 +712,10 @@
     .nav a { padding: 6px 6px; font-size: 13px; }
     .brand-mark { width: 28px; height: 28px; }
   }
+  @media (max-width: 360px) {
+    .nav a { padding: 6px 4px; font-size: 12.5px; }
+    .nav a[href="#approach"] { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -746,7 +763,7 @@
         <dl class="facts reveal" style="--d:.25s">
           <div class="fact"><dt>~25 yrs</dt><dd>writing code</dd></div>
           <div class="fact"><dt>7–8</dt><dd>full-stack apps since 2025</dd></div>
-          <div class="fact"><dt>7</dt><dd>projects shown here</dd></div>
+          <div class="fact"><dt>9</dt><dd>projects shown here</dd></div>
           <div class="fact"><dt>Brookings</dt><dd>South Dakota</dd></div>
         </dl>
       </div>
@@ -781,19 +798,21 @@
       <div class="section-head">
         <div class="reveal">
           <span class="eyebrow">Selected work</span>
-          <h2 id="work-title">Seven projects, conceived and built by me.</h2>
+          <h2 id="work-title">Nine projects, conceived and built by me.</h2>
         </div>
-        <p class="reveal" style="--d:.08s">Web SaaS, the systems behind a planned consulting practice, and Windows desktop apps I built for my own use. Each write-up covers what it is, what I built, and the decisions that shaped it.</p>
+        <p class="reveal" style="--d:.08s">Web SaaS, the outreach tool I built to market one of them, the systems behind a planned consulting practice, Windows desktop apps I built for my own use, and a bookkeeping course app for my own learning. Each write-up covers what it is, what I built, and the decisions that shaped it.</p>
       </div>
 
       <ol class="case-index-list reveal" aria-label="Projects on this page">
         <li><a href="#scholium"><span>01</span>Scholium</a></li>
-        <li><a href="#qorva"><span>02</span>Qorva Global Trade</a></li>
-        <li><a href="#decision-suite"><span>03</span>Decision Suite</a></li>
-        <li><a href="#ops"><span>04</span>Ops</a></li>
-        <li><a href="#rosalindcam-studio"><span>05</span>RosalindCam Studio</a></li>
-        <li><a href="#rosalindcam"><span>06</span>RosalindCam</a></li>
-        <li><a href="#pingbuoy"><span>07</span>PingBuoy</a></li>
+        <li><a href="#livesheet"><span>02</span>LiveSheet Campaigns</a></li>
+        <li><a href="#qorva"><span>03</span>Qorva Global Trade</a></li>
+        <li><a href="#decision-suite"><span>04</span>Decision Suite</a></li>
+        <li><a href="#ops"><span>05</span>Ops</a></li>
+        <li><a href="#rosalindcam-studio"><span>06</span>RosalindCam Studio</a></li>
+        <li><a href="#rosalindcam"><span>07</span>RosalindCam</a></li>
+        <li><a href="#applied-bookkeeping"><span>08</span>Applied Full-Charge Bookkeeping</a></li>
+        <li><a href="#pingbuoy"><span>09</span>PingBuoy</a></li>
       </ol>
 
       <div class="cases">
@@ -865,8 +884,80 @@
           </div>
         </article>
 
-        <!-- 02 Qorva -->
-        <article class="case flip" id="qorva" aria-labelledby="qorva-title">
+        <!-- 02 LiveSheet Campaigns -->
+        <article class="case flip" id="livesheet" aria-labelledby="livesheet-title">
+          <div class="case-media reveal">
+            <div class="frame">
+              <div class="frame-bar" aria-hidden="true">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <div class="frame-url">livesheet campaigns — leads sheet</div>
+                <div class="spacer"></div>
+              </div>
+              <div class="ratio" aria-hidden="true">
+                <div class="preview">
+                  <div class="lsx">
+                    <div class="lsx-head"><span><b>Co-Op outreach</b> · Leads</span><span>read fresh · M–F 7:00 AM</span></div>
+                    <div class="lsx-grid">
+                      <div class="lsx-row"><span>#</span><span>email</span><span>status</span></div>
+                        <div class="lsx-row"><span>2</span><span><i style="width:62%"></i></span><span><span class="lsx-tag acc">touch_1_sent</span></span></div>
+                        <div class="lsx-row"><span>3</span><span><i style="width:48%"></i></span><span><span class="lsx-tag ok">replied</span></span></div>
+                        <div class="lsx-row"><span>4</span><span><i style="width:70%"></i></span><span><span class="lsx-tag acc">touch_2_sent</span></span></div>
+                        <div class="lsx-row"><span>5</span><span><i style="width:54%"></i></span><span><span class="lsx-tag warn">unsubscribed</span></span></div>
+                        <div class="lsx-row"><span>6</span><span><i style="width:66%"></i></span><span><span class="lsx-tag ">new</span></span></div>
+                        <div class="lsx-row"><span>7</span><span><i style="width:44%"></i></span><span><span class="lsx-tag warn">bounced</span></span></div>
+                        <div class="lsx-row"><span>8</span><span><i style="width:58%"></i></span><span><span class="lsx-tag ">new</span></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="case-media-note"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2.5" y="3" width="11" height="10" rx="2"/><path d="M2.5 6h11"/></svg>Illustration of a campaign Sheet. Contact details are left out.</p>
+          </div>
+
+          <div class="case-body reveal" style="--d:.08s">
+            <div class="case-kicker"><span class="case-index">02</span><span class="case-cat">Email campaign engine · Web</span></div>
+            <h3 id="livesheet-title">LiveSheet Campaigns</h3>
+            <p class="case-lede">Spreadsheet-driven email outreach through Google Sheets and Gmail. I built it in about a week to run Scholium’s outreach, and used it successfully in production.</p>
+
+            <div class="case-block">
+              <h4>What I built</h4>
+              <ul class="ticks">
+                <li><strong>Live rows, not snapshots.</strong> Each campaign reads its Google Sheet fresh on every run, so contacts added mid-campaign are picked up at the next send.</li>
+                <li>A separate Sheet, schedule, and daily cap per campaign, with sequences of up to three touches.</li>
+                <li>Conditional templates that change per contact, and every outcome written back to the contact’s row.</li>
+                <li>Owner-only test sends and dry runs before anything real goes out.</li>
+              </ul>
+            </div>
+
+            <div class="case-block">
+              <h4>Notable decisions</h4>
+              <div class="decision">
+                <div class="decision-item">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5l6 2.2v4.6c0 3.9-2.6 6.8-6 8.2-3.4-1.4-6-4.3-6-8.2V4.7l6-2.2z"/><path d="M7.3 10.1l1.9 1.9 3.6-3.8"/></svg>
+                  <p><strong>Built to meet CAN-SPAM.</strong> Every email carries a unique unsubscribe link, and opt-outs go on a global suppression list that every campaign checks before sending. Replies and permanent bounces stop follow-ups automatically, and daily caps apply per campaign and overall.</p>
+                </div>
+                <div class="decision-item">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M4 10l4-4M4 10l4 4"/></svg>
+                  <p><strong>Moved off Supabase.</strong> It launched on Vercel with Supabase. When it outgrew Supabase’s free plan, I moved it to a Hetzner VPS and swapped Supabase for plain PostgreSQL.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-meta">
+              <div class="meta-row"><span>Stack</span>
+                <ul class="chips" aria-label="LiveSheet Campaigns stack">
+                  <li class="chip">Next.js 16</li><li class="chip">React 19</li><li class="chip">TypeScript</li><li class="chip">PostgreSQL</li><li class="chip">Google OAuth</li><li class="chip">Gmail API</li><li class="chip">Google Sheets API</li><li class="chip">Hetzner VPS</li>
+                </ul>
+              </div>
+              <div class="meta-row"><span>Status</span>
+                <div class="status-line"><span class="pill pill--offline">Offline</span><small>Used in production; offline for now.</small></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 Qorva -->
+        <article class="case" id="qorva" aria-labelledby="qorva-title">
           <div class="case-media reveal">
             <div class="frame">
               <div class="frame-bar" aria-hidden="true">
@@ -891,7 +982,7 @@
           </div>
 
           <div class="case-body reveal" style="--d:.08s">
-            <div class="case-kicker"><span class="case-index">02</span><span class="case-cat">Trade &amp; finance SaaS</span></div>
+            <div class="case-kicker"><span class="case-index">03</span><span class="case-cat">Trade &amp; finance SaaS</span></div>
             <h3 id="qorva-title">Qorva Global Trade</h3>
             <p class="case-lede">A workflow platform for solo and small import/export operators.</p>
 
@@ -934,12 +1025,12 @@
           </div>
         </article>
 
-        <!-- 03 + 04: one venture -->
+        <!-- 04 + 05: one venture -->
         <div class="case-group" role="group" aria-labelledby="venture-label">
-          <p class="group-label reveal" id="venture-label"><span>03–04</span>One venture: a planned consulting practice at rosalindgash.com</p>
+          <p class="group-label reveal" id="venture-label"><span>04–05</span>One venture: a planned consulting practice at rosalindgash.com</p>
 
-          <!-- 03 Decision Suite -->
-          <article class="case" id="decision-suite" aria-labelledby="ds-title">
+          <!-- 04 Decision Suite -->
+          <article class="case flip" id="decision-suite" aria-labelledby="ds-title">
             <div class="case-media reveal">
               <div class="frame">
                 <div class="frame-bar" aria-hidden="true">
@@ -955,7 +1046,7 @@
             </div>
 
             <div class="case-body reveal" style="--d:.08s">
-              <div class="case-kicker"><span class="case-index">03</span><span class="case-cat">Financial decision system · Web</span></div>
+              <div class="case-kicker"><span class="case-index">04</span><span class="case-cat">Financial decision system · Web</span></div>
               <h3 id="ds-title">SaaS Financial Decision Suite</h3>
               <p class="case-lede">The flagship demonstration for a planned fixed-scope consulting practice at rosalindgash.com: financial decision systems for founder-led SaaS companies.</p>
               <p class="case-note">It runs on <strong>Havenpoint Workflow</strong>, a fictional SaaS company with 24&nbsp;months of synthetic data. The company and its data are not real.</p>
@@ -996,8 +1087,8 @@
             </div>
           </article>
 
-          <!-- 04 Ops -->
-          <article class="case flip" id="ops" aria-labelledby="ops-title">
+          <!-- 05 Ops -->
+          <article class="case" id="ops" aria-labelledby="ops-title">
             <div class="case-media reveal">
               <div class="frame">
                 <div class="frame-bar" aria-hidden="true">
@@ -1044,7 +1135,7 @@
             </div>
 
             <div class="case-body reveal" style="--d:.08s">
-              <div class="case-kicker"><span class="case-index">04</span><span class="case-cat">CRM &amp; client portal</span></div>
+              <div class="case-kicker"><span class="case-index">05</span><span class="case-cat">CRM &amp; client portal</span></div>
               <h3 id="ops-title">Ops</h3>
               <p class="case-lede">The backend for rosalindgash.com, the site for my planned consulting practice around the SaaS Financial Decision Suite.</p>
 
@@ -1070,11 +1161,11 @@
           </article>
         </div>
 
-        <!-- 05 + 06: Windows desktop -->
+        <!-- 06 + 07: Windows desktop -->
         <div class="case-group" role="group" aria-labelledby="desktop-label">
-          <p class="group-label reveal" id="desktop-label"><span>05–06</span>Windows desktop apps I built for my own videos</p>
+          <p class="group-label reveal" id="desktop-label"><span>06–07</span>Windows desktop apps I built for my own videos</p>
 
-          <!-- 05 RosalindCam Studio (wide) -->
+          <!-- 06 RosalindCam Studio (wide) -->
           <article class="case case--wide" id="rosalindcam-studio" aria-labelledby="rcs-title">
             <div class="case-media reveal">
               <div class="frame">
@@ -1092,7 +1183,7 @@
 
             <div class="case-body case-body--split reveal" style="--d:.08s">
               <div class="split-a">
-                <div class="case-kicker"><span class="case-index">05</span><span class="case-cat">Video podcast production · Windows desktop</span></div>
+                <div class="case-kicker"><span class="case-index">06</span><span class="case-cat">Video podcast production · Windows desktop</span></div>
                 <div class="title-row">
                   <img class="app-icon" src="assets/images/projects/rosalindcam-studio-icon.png" width="256" height="256" alt="" loading="lazy" decoding="async" />
                   <h3 id="rcs-title">RosalindCam Studio</h3>
@@ -1150,8 +1241,8 @@
             </div>
           </article>
 
-          <!-- 06 RosalindCam -->
-          <article class="case" id="rosalindcam" aria-labelledby="rc-title">
+          <!-- 07 RosalindCam -->
+          <article class="case flip" id="rosalindcam" aria-labelledby="rc-title">
             <div class="case-media reveal">
               <div class="frame">
                 <div class="frame-bar" aria-hidden="true">
@@ -1167,7 +1258,7 @@
             </div>
 
             <div class="case-body reveal" style="--d:.08s">
-              <div class="case-kicker"><span class="case-index">06</span><span class="case-cat">Screen &amp; webcam recorder · Windows desktop</span></div>
+              <div class="case-kicker"><span class="case-index">07</span><span class="case-cat">Screen &amp; webcam recorder · Windows desktop</span></div>
               <div class="title-row">
                 <img class="app-icon" src="assets/images/projects/rosalindcam-icon.png" width="256" height="256" alt="" loading="lazy" decoding="async" />
                 <h3 id="rc-title">RosalindCam</h3>
@@ -1215,7 +1306,65 @@
           </article>
         </div>
 
-        <!-- 07 PingBuoy -->
+        <!-- 08 Applied Full-Charge Bookkeeping -->
+        <article class="case" id="applied-bookkeeping" aria-labelledby="afcb-title">
+          <div class="case-media reveal">
+            <div class="frame">
+              <div class="frame-bar" aria-hidden="true">
+                <div class="dots"><span></span><span></span><span></span></div>
+                <div class="frame-url">applied full-charge bookkeeping — dashboard</div>
+                <div class="spacer"></div>
+              </div>
+              <div class="shot shot--crop">
+                <img src="assets/images/projects/applied-bookkeeping.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="Applied Full-Charge Bookkeeping dashboard: a sidebar listing the ten phases with an overall progress bar at 6 of 25 lessons, and a main area with summary cards for 24% course complete, 6 lessons done, 10 phases and 57 study hours, above cards for each phase with completed lessons checked off." />
+              </div>
+            </div>
+            <p class="case-media-note"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2.5" y="3" width="11" height="10" rx="2"/><path d="M2.5 6h11"/></svg>Screenshot. Dashboard partway through the course.</p>
+          </div>
+
+          <div class="case-body reveal" style="--d:.08s">
+            <div class="case-kicker"><span class="case-index">08</span><span class="case-cat">EdTech · Personal learning app</span></div>
+            <h3 id="afcb-title">Applied Full-Charge Bookkeeping</h3>
+            <p class="case-lede">A self-paced bookkeeping curriculum I built for myself, in a single self-contained web page. Another foray into EdTech, alongside Scholium.</p>
+
+            <div class="case-block">
+              <h4>What I built</h4>
+              <ul class="ticks">
+                <li><strong>25 lessons across ten phases</strong>, about 57 hours of study, from the accounting equation to a capstone practicum.</li>
+                <li>Quizzes, homework assignments with grading rubrics, and practical accounting exercises.</li>
+                <li>Preparation material for the AIPB Certified Bookkeeper exam.</li>
+                <li>A dashboard with progress tracking, saved in the browser.</li>
+              </ul>
+            </div>
+
+            <div class="case-block">
+              <h4>Notable decisions</h4>
+              <div class="decision">
+                <div class="decision-item">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="12" height="15" rx="2"/><path d="M7 6.5h6M7 10h6M7 13.5h3.5"/></svg>
+                  <p><strong>Copy-the-prompt AI grading.</strong> Each homework assignment has a Copy Prompt + Rubric button that builds a grading prompt from the assignment and its rubric. I paste it into ChatGPT or Claude myself.</p>
+                </div>
+                <div class="decision-item">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 2.5h6l3 3v12h-9z"/><path d="M11.5 2.5v3h3"/></svg>
+                  <p><strong>One file, no backend.</strong> The whole app is a single HTML file with no server and no database. Progress lives in the browser’s local storage.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-meta">
+              <div class="meta-row"><span>Stack</span>
+                <ul class="chips" aria-label="Applied Full-Charge Bookkeeping stack">
+                  <li class="chip">HTML5</li><li class="chip">CSS3</li><li class="chip">JavaScript</li><li class="chip">Alpine.js 3.14.0</li><li class="chip">Browser localStorage</li>
+                </ul>
+              </div>
+              <div class="meta-row"><span>Status</span>
+                <div class="status-line"><span class="pill pill--personal">Personal build · v1.0</span><small>Complete; I use it for my own study.</small></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 09 PingBuoy -->
         <article class="case flip" id="pingbuoy" aria-labelledby="pingbuoy-title">
           <div class="case-media reveal">
             <a class="preview-link" href="https://pingbuoy-demo.rrgash.chatgpt.site/" target="_blank" rel="noopener noreferrer" aria-label="Open the PingBuoy live demo with sample data (opens in a new tab)">
@@ -1267,7 +1416,7 @@
           </div>
 
           <div class="case-body reveal" style="--d:.08s">
-            <div class="case-kicker"><span class="case-index">07</span><span class="case-cat">Website monitoring SaaS</span></div>
+            <div class="case-kicker"><span class="case-index">09</span><span class="case-cat">Website monitoring SaaS</span></div>
             <h3 id="pingbuoy-title">PingBuoy</h3>
             <p class="case-lede">Monitoring for websites: uptime checks, dead-link detection, SSL certificate expiration tracking, alerts, analytics, status information, and subscription workflows.</p>
 
